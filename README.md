@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi there 👋, I'm Azeem<br><br>### 👨‍💻 I'm currently working on  <br>Building a **telemedicine platform** with AI chat and appointment scheduling.  <br><br>### 🤝 I'm looking to collaborate on  <br>Open-source **Laravel, Next.js, and AI projects**.  <br><br>### 🛠️ I'm looking for help with  <br>Optimizing **microservices architecture** and **scalable APIs**.  <br><br>### 📚 I'm currently learning  <br>**German language**, advanced **Laravel patterns**, and **cloud deployment**.  <br><br>### 💬 Ask me about  <br>**PHP, Laravel, Next.js, or setting up e-commerce platforms**.  <br><br>### ✦ Fun fact  <br>I drink ☕ more than water when I’m coding!  <br><br><br>---<br><br>## 🛠️ Tech Stack  <br>![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)  <br>![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)  <br>![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)  <br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  <br>![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  <br>![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  <br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)  <br>![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  <br>![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  <br>![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  <br><br>---<br><br>## 📌 Pinned Projects  <br><br>[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=mianazim53&repo=telemedicine-platform&theme=tokyonight)](https://github.com/mianazim53/telemedicine-platform)  <br>[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=mianazim53&repo=laravel-microservices&theme=tokyonight)](https://github.com/mianazim53/laravel-microservices)  <br>[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=mianazim53&repo=nextjs-ecommerce&theme=tokyonight)](https://github.com/mianazim53/nextjs-ecommerce)  <br>[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=mianazim53&repo=Docker-Laravel&theme=tokyonight)](https://github.com/mianazim53/Docker-Laravel)  <br>[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=mianazim53&repo=demo&theme=tokyonight)](https://github.com/mianazim53/demo)  <br><br>---<br><br>## 📊 GitHub Stats  <br>![](https://github-readme-stats.vercel.app/api?username=mianazim53&show_icons=true&theme=tokyonight)  <br>![](https://github-readme-streak-stats.herokuapp.com/?user=mianazim53&theme=tokyonight)  <br>![](https://github-readme-stats.vercel.app/api/top-langs/?username=mianazim53&layout=compact&theme=tokyonight)  <br><br>---<br><br>## 🌐 Connect with me  <br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-azeem-052b19219/)  <br>[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=About.me&logoColor=white)](https://bucolic-gelato-950496.netlify.app/)  <br>[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mianazim53@gmail.com)  <br><br>---<br>
 
-<!--
-**mianazim53/mianazim53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=ff&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ff&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ff&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+[![](https://visitcount.itsvg.in/api?id=ff&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
